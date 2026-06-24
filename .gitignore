@@ -1,0 +1,15 @@
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables - SECRET KEYS
+.env
+
+# Python cache
+__pycache__/
+*.py[oc]
+
+# Build files
+build/
+dist/
+*.egg-info
